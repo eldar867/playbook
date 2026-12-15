@@ -1,0 +1,2 @@
+[web]
+server1 ansible_host=172.31.157.127 ansible_user=eldar867
